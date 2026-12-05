@@ -1,0 +1,377 @@
+{
+  "basics": {
+    "name": "Kirill Khalikov",
+    "label": "Consumer Researcher · UX/CX Research · Applied Social Science",
+    "email": "kirillkhalikov@vk.com",
+    "location": {
+      "address": "Almaty, Kazakhstan · Open to international opportunities",
+      "city": "Almaty",
+      "countryCode": "KZ"
+    },
+    "summary": "UX/CX and consumer researcher with 3+ years of experience in product and marketing research at inDrive, X5 Retail Group and T-Bank. Experienced in end-to-end quantitative and qualitative research, tracking programmes, survey design and advanced analytical methods.\n\nCombines applied industry research with academic work in sociology, social capital and survey methodology.\n\nAuthor of scientific publications with a focus on quantitative methods in social research.\n\nCurrently works across APAC markets in English at a global ride-hailing service, where marketing research is combined with geoanalytics for visibility targeting."
+  },
+  "interests": [
+    {
+      "name": "Consumer research",
+      "keywords": [
+        "Consumer behaviour and customer experience",
+        "Digital products and service research"
+      ]
+    },
+    {
+      "name": "Methodology",
+      "keywords": [
+        "Quantitative and mixed-methods research design",
+        "Survey methodology and data quality"
+      ]
+    },
+    {
+      "name": "Sociology",
+      "keywords": [
+        "Social capital and social networks",
+        "Post-Soviet and Eastern European societies"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "HSE University",
+      "studyType": "MA",
+      "area": "Applied Methods of Social Market Analysis",
+      "startDate": "2023",
+      "endDate": "2025",
+      "courses": [
+        "Master’s thesis: “The Relationship Between Non-Cognitive Skills and Social Capital Among Russians”",
+        "Unified Master’s–PhD Track Scholarship"
+      ],
+      "ranking": "QS Ranking: Top-52 in Sociology (2021)"
+    },
+    {
+      "institution": "HSE University",
+      "studyType": "BA",
+      "area": "Sociology",
+      "startDate": "2019",
+      "endDate": "2023",
+      "courses": [
+        "Bachelor’s thesis: “The Influence of Social Capital on Labour Market Mobility in Modern Russia”",
+        "Third place, HSE Best Student Research Paper Competition (2023)"
+      ],
+      "ranking": "QS Ranking: Top-52 in Sociology (2021)"
+    }
+  ],
+  "work": [
+    {
+      "name": "inDrive",
+      "position": "Middle Consumer Researcher",
+      "location": "Almaty, Kazakhstan · APAC and global markets",
+      "startDate": "2026-04",
+      "summary": "Consumer research for a global ride-hailing and urban mobility platform, working across APAC and other international markets in English.",
+      "highlights": [
+        "Conduct end-to-end quantitative research, including ad-hoc studies and recurring tracking such as Brand Health Tracking.",
+        "Coordinate research agency work and cross-functional communication.",
+        "Contribute to the creation of a research data repository to increase the accessibility and value of research within the company.",
+        "Work on survey design, quantitative research and market intelligence."
+      ]
+    },
+    {
+      "name": "X5 Retail Group",
+      "position": "Middle CX Researcher",
+      "location": "Russia",
+      "startDate": "2024-12",
+      "endDate": "2026-03",
+      "summary": "Customer experience research for the Pyaterochka mobile application.",
+      "highlights": [
+        "Conducted 40 quantitative and 30 qualitative studies; findings informed redesign of key customer journeys and reprioritisation of the development backlog.",
+        "Relaunched recurring NPS and CSAT tracking for core in-app scenarios.",
+        "Introduced post-analysis data weighting to improve quantitative research tooling.",
+        "Delivered an internal lecture on data-collection platforms, including Pathway and Fastuna."
+      ]
+    },
+    {
+      "name": "T-Bank",
+      "position": "Junior / Middle CX Researcher",
+      "location": "Moscow, Russia",
+      "startDate": "2022-04",
+      "endDate": "2024-12",
+      "summary": "Customer experience research across product and design teams at a fully digital bank.",
+      "highlights": [
+        "Conducted 80+ quantitative studies end-to-end, from initial scoping to reporting and recommendations.",
+        "Reviewed research backlogs and prioritised research across three product teams and two design teams.",
+        "Streamlined customer feedback and satisfaction metrics; relaunched more than eight NPS, CSI and CSAT tracking studies.",
+        "Owned dashboards and metric interpretation; updated Brand Health Tracking methodology and tested advertising creatives.",
+        "Creative testing informed campaigns with reported CTR uplift of 7–16%.",
+        "Applied MaxDiff analysis to subscription content research."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Quantitative methods",
+      "keywords": [
+        "NPS / CSI / CSAT tracking",
+        "A/B testing",
+        "Regression analysis",
+        "Cluster analysis",
+        "MaxDiff",
+        "Conjoint analysis",
+        "Price Sensitivity Meter (PSM)",
+        "Kano model",
+        "Segmentation",
+        "First Click Test"
+      ]
+    },
+    {
+      "name": "Qualitative and UX methods",
+      "keywords": [
+        "In-depth interviews",
+        "Usability testing",
+        "JTBD interviews",
+        "Thematic coding",
+        "Customer journey mapping",
+        "Personas",
+        "Service blueprint"
+      ]
+    },
+    {
+      "name": "Analysis software",
+      "keywords": [
+        "SPSS",
+        "Stata",
+        "R",
+        "Python (pandas, SciPy, scikit-learn)",
+        "SQL"
+      ]
+    },
+    {
+      "name": "Survey platforms and other tools",
+      "keywords": [
+        "MS Office",
+        "DataTile",
+        "QuestionPro",
+        "SurveyMonkey",
+        "ChatGPT",
+        "Claude"
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "name": "The Influence of Social Capital on Labour Market Mobility in Modern Russia",
+      "publisher": "Journal of Economic Sociology",
+      "releaseDate": "2026-01-21",
+      "url": "https://doi.org/10.17323/1726-3247-2026-1-43-78"
+    },
+    {
+      "name": "Comparison of Two Data Collection Methods: Online Survey versus Telephone Survey",
+      "publisher": "Sociology 4M: Methodology, Methods, Mathematical Modelling, Russian Academy of Sciences",
+      "releaseDate": "in press"
+    },
+    {
+      "name": "Social Capital in Russia in 2016 and 2018",
+      "publisher": "RMES Bulletin, HSE Moscow",
+      "releaseDate": "2024-11-19",
+      "url": "https://doi.org/10.19181/rlms-hse.2024.8"
+    }
+  ],
+  "talks": [
+    {
+      "name": "Internship as a Source of Precarious Employment: An Analysis of the Social Position of Interns",
+      "event": "Kovalevsky Readings, Saint Petersburg State University",
+      "year": "2022"
+    }
+  ],
+  "teaching": [
+    {
+      "position": "Seminarian, Economic Sociology",
+      "startDate": "2023",
+      "endDate": "2025",
+      "details": {
+        "Status": "Seminarian",
+        "Course": "Economic Sociology",
+        "Institution": "HSE University (National Research University Higher School of Economics)",
+        "Educational Programme": "World Economy (Bachelor’s Programme)",
+        "Faculty": "Faculty of World Economy and International Affairs",
+        "Department": "Department of Sociology",
+        "Academic Year": "2023/2024, 2024/2025",
+        "Study Level": "1st-year undergraduate",
+        "Course Status": "Compulsory",
+        "Teaching Period": "Modules 1 and 2",
+        "Course Credits": "3 ECTS-equivalent credits (HSE credits)"
+      },
+      "summary": "Taught first-year B.A. World Economy students; designed lectures and seminars and assessed coursework and examinations. Instructor rating: 4.6/5.0."
+    },
+    {
+      "position": "Teaching Assistant, Practicum in Economic Sociology",
+      "organization": "HSE University",
+      "startDate": "2022",
+      "endDate": "2022",
+      "summary": "Supported third-year B.A. Sociology students in qualitative research design, fieldwork protocols, coding and academic report writing."
+    }
+  ],
+  "languages": [
+    {
+      "language": "Russian",
+      "fluency": "Native"
+    },
+    {
+      "language": "English",
+      "fluency": "C1 (IELTS 6.5)"
+    },
+    {
+      "language": "German",
+      "fluency": "A2 (Goethe-Institut certificate)"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Combined Master’s–PhD Track Scholarship",
+      "awarder": "HSE University",
+      "date": "2023–2025",
+      "highlights": [
+        "Selected through a competitive admission process for HSE University's Combined Master's–PhD Track in Sociology (2023/2024 academic year).",
+        "Monthly scholarship: RUB 50,000 during the Master's programme."
+      ],
+      "links": [
+        {
+          "label": "Official HSE announcement",
+          "url": "https://www.hse.ru/ma/msa/news/866431501.html"
+        },
+        {
+          "label": "HSE scholarship information",
+          "url": "https://aspirantura.hse.ru/en/mastersphd2025/"
+        }
+      ]
+    },
+    {
+      "title": "Scholarship Competition Finalist",
+      "awarder": "Vladimir Potanin Foundation",
+      "date": "2024",
+      "highlights": [
+        "Selected as a finalist in the 2023/2024 Vladimir Potanin Scholarship Competition, advancing to the second stage of the national selection process.",
+        "Officially listed among applicants admitted to the second stage (Application No. SK24-003236)."
+      ],
+      "links": [
+        {
+          "label": "Official list of finalists — Vladimir Potanin Foundation, p. 56",
+          "url": "https://fondpotanin.ru/upload/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA%20%D1%81%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%82%D0%BE%D0%B2%20-%20%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%20%D0%BA%D0%BE%D0%BD%D0%BA%D1%83%D1%80%D1%81%D0%B0%202023-2024%20%D1%83%D1%87%D0%B5%D0%B1%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B3%D0%BE%D0%B4%D0%B0,%20%D0%B4%D0%BE%D0%BF%D1%83%D1%89%D0%B5%D0%BD%D0%BD%D1%8B%D1%85%20%D0%BA%D0%BE%20%D0%B2%D1%82%D0%BE%D1%80%D0%BE%D0%BC%D1%83%20%D1%8D%D1%82%D0%B0%D0%BF%D1%83.pdf#page=56"
+        }
+      ]
+    },
+    {
+      "title": "Student Research Paper Competition (NIRS-2023)",
+      "awarder": "HSE University",
+      "date": "2023",
+      "highlights": [
+        "Third Prize in the category Best Sociology Research Paper by Master's Students and 2023 Graduates.",
+        "Research paper: The Impact of Social Capital on Labour Mobility in Contemporary Russia.",
+        "Academic supervisor: Yana Roshchina."
+      ],
+      "links": [
+        {
+          "label": "Official HSE announcement",
+          "url": "https://www.hse.ru/ma/msa/students/news/898877991.html"
+        },
+        {
+          "label": "Official competition results",
+          "url": "https://www.hse.ru/nirs/nirs2023_results"
+        }
+      ]
+    },
+    {
+      "title": "Student and Alumni Olympiad “Vysshaya Liga”",
+      "awarder": "HSE University",
+      "date": "2022/2023",
+      "highlights": [
+        {
+          "text": "Diploma of the Second Degree in Sociology in four subject tracks:",
+          "items": [
+            "Comprehensive Social Analysis.",
+            "Applied Methods of Social Market Analysis.",
+            "Sociology of the Public Sphere and Digital Analytics.",
+            "Comparative Social Research."
+          ]
+        }
+      ],
+      "links": [
+        {
+          "label": "Official HSE Olympiad results — Sociology, p. 2",
+          "url": "https://olymp.hse.ru/mirror/pubs/share/634814637#page=2"
+        }
+      ]
+    }
+  ],
+  "dissemination": [
+    {
+      "title": "Research Industry Meetup",
+      "awarder": "Tiburon Research",
+      "date": "2026",
+      "highlights": [
+        "Speaker representing inDrive at the event (presentation delivered in Russian)."
+      ],
+      "links": [
+        {
+          "label": "Video recording of the presentation",
+          "url": "https://www.youtube.com/watch?v=cun7Gh5JrrM"
+        }
+      ]
+    },
+    {
+      "title": "Science Battles (VIII Season)",
+      "awarder": "HSE University",
+      "date": "2025",
+      "highlights": [
+        "Semi-finalist speaker at the second semi-final of HSE University's VIII Science Battles season (presentation delivered in Russian).",
+        "Presented research on the role of family and social networks in career development and labor market mobility: Fast Track to Career: Family Is What Matters."
+      ],
+      "links": [
+        {
+          "label": "Official HSE coverage",
+          "url": "https://www.hse.ru/news/science/1045610431.html"
+        }
+      ]
+    },
+    {
+      "title": "Research Media Coverage",
+      "awarder": "Forbes Russia",
+      "date": "2024",
+      "highlights": [
+        "Research findings on spontaneous consumer purchasing behavior, conducted as part of Tinkoff Data's analytical project for the BNPL service Dolyame, featured in Forbes Russia."
+      ],
+      "links": [
+        {
+          "label": "Forbes Russia article",
+          "url": "https://www.forbes.ru/novosti-kompaniy/511245-issledovanie-dolami-kazdyj-tretij-soversaet-spontannuu-pokupku-raz-v-mesac"
+        }
+      ]
+    },
+    {
+      "title": "Laboratory for Studies in Economic Sociology",
+      "awarder": "HSE University",
+      "date": "2024",
+      "highlights": [
+        "Presented research at the laboratory's project seminar: Women Engineers: Barriers to Integration into Professional Communities (presentation delivered in Russian)."
+      ],
+      "links": [
+        {
+          "label": "Official HSE seminar archive",
+          "url": "https://ecsoclab.hse.ru/project"
+        }
+      ]
+    }
+  ],
+  "identifiers": [
+    {
+      "label": "ORCID",
+      "value": "0000-0003-3665-6004",
+      "url": "https://orcid.org/0000-0003-3665-6004"
+    },
+    {
+      "label": "Web of Science ResearcherID",
+      "value": "GSI-6554-2022"
+    },
+    {
+      "label": "Scopus Author ID",
+      "value": "60549928600"
+    }
+  ]
+}
